@@ -1,1 +1,1 @@
-# HRMPlaywrightFM
+# HRMPlaywrightFramework
