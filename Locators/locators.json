@@ -1,0 +1,17 @@
+{
+    "login": {
+        "Username": {
+            "type": "placeholder",
+            "value": "Username"
+        },
+        "Password": {
+            "type": "placeholder",
+            "value": "Password"
+        },
+        "LoginButton": {
+            "type": "role",
+            "role": "button",
+            "name": "Login"
+        }
+    }
+}
