@@ -1,0 +1,1 @@
+{"attachments":[],"errors":[{"message":"beforeEach hook failed: SyntaxError: Error reading storage state from auth/user.json:\nUnexpected end of JSON input","trace":"SyntaxError: Error reading storage state from auth/user.json:\nUnexpected end of JSON input","status":"broken","timestamp":1798274305842}]}

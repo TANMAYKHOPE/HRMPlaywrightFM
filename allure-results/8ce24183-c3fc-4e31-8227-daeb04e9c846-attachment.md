@@ -1,0 +1,17 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: HRM_NavigationFixture.spec.ts >> ---*OrangeHRM_Module_Navigations_Fixtures*--- >> Verify the navigation of HRM using Fixtures to Admin 
+- Location: tests\HRM_NavigationFixture.spec.ts:16:9
+
+# Error details
+
+```
+SyntaxError: Error reading storage state from auth/user.json:
+Unexpected end of JSON input
+```

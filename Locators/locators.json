@@ -13,5 +13,50 @@
             "role": "button",
             "name": "Login"
         }
+    },
+    "navigation":{
+        "admin":{
+
+            "type":"role",
+            "role":"link",
+            "name":"Admin"
+
+
+        },
+        "leave":{
+
+            "type":"role",
+            "role":"link",
+            "name":"Leave"
+
+        },
+        "Recruitment":{
+            "type":"role",
+            "role":"link",
+            "name":"Recruitment"
+
+        },
+        "Performance":{
+
+            "type":"role",
+            "role":"link",
+            "name":"Performance"
+
+        },
+        "Maintenance":{
+            "type":"role",
+            "role":"link",
+            "name":"Maintenance"
+
+        },
+        "claim":{
+
+            "type":"role",
+            "role":"link",
+            "name":"Claim"
+
+        }
+
+
     }
 }

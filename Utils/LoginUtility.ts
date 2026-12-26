@@ -12,7 +12,11 @@ export class LoginUtility{
 
     await page.goto(testConfig.baseUrl);
 
+    console.log(`Before login:- `, page.url());
+
     await loginPage.login(testConfig.credentials.username,testConfig.credentials.password);
+
+    console.log(`After login:- `, page.url());
 
 
     }

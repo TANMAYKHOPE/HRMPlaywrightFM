@@ -39,9 +39,54 @@ export default defineConfig({
   },
 
   projects: [
+
+    //Project 1:- Autheticaion setup
+    {
+      name: 'setup',
+
+      testMatch: /HRM_Auth.setup\.spec\.ts/,
+      use: {
+        ...devices['Desktop Chrome']
+        ,
+
+        storageState: {
+          cookies: [],
+          origins: []
+        }
+      }
+
+    },
+
+    //Project  2:- Autheticated Tests
+
+
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: 'auth/user.json'
+      },
+
+      dependencies: ['setup'],
+
+      testMatch: [/HRM_Navigation\.spec\.ts/,
+        /HRM_NavigationFixture\.spec\.ts/]
     },
+    //Project 3:- Unautheticate Login test
+    {
+      name: 'login-tests',
+      testMatch: /HRM_Login\.spec\.ts/,
+
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: {
+          cookies: [],
+          origins: []
+        }
+
+
+      },
+    },
+
   ],
 });
